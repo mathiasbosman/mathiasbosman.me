@@ -45,7 +45,7 @@
     "postcss": "^8.4.31",
     "prettier": "3.6.2",
     "prettier-plugin-tailwindcss": "^0.5.4",
-    "tailwindcss": "^3.4.0",
+    "tailwindcss": "^4.3.5",
     "typescript": "^5.4.5",
     "vite": "^6.4.1",
     "vitest": "^5.1.1"
