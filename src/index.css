@@ -4,7 +4,8 @@
 
 html {
   scroll-behavior: smooth;
-  scroll-padding-top: 1rem;
+  /* Keeps anchor targets clear of the sticky header (h-[4.5rem]). */
+  scroll-padding-top: 4.5rem;
 }
 
 html.dark {
@@ -50,5 +51,29 @@ footer {
   main > section,
   footer {
     transition: none;
+  }
+}
+
+/*
+ * Subtle scroll reveal, progressive enhancement only: transform-only (never opacity) so content stays readable
+ * and contrast checks stay valid while an element is mid-animation.
+ */
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    .reveal {
+      animation: reveal linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 60%;
+    }
+  }
+}
+
+@keyframes reveal {
+  from {
+    transform: translateY(1.5rem);
+  }
+
+  to {
+    transform: none;
   }
 }

@@ -5,7 +5,7 @@ describe('portfolioConfig', () => {
   it('defines unique in-page navigation targets', () => {
     const navigationTargets = portfolioConfig.navigation.map((item) => item.href);
 
-    expect(navigationTargets).toEqual(['#work', '#experience', '#contact']);
+    expect(navigationTargets).toEqual(['#work', '#experience', '#projects', '#contact']);
     expect(new Set(navigationTargets).size).toBe(navigationTargets.length);
   });
 

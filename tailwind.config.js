@@ -16,6 +16,9 @@ export default {
         pink: '#FF8FF8',
         warm: '#F3EFE7',
       },
+      fontFamily: {
+        serif: ['"Instrument Serif"', 'ui-serif', 'Georgia', 'serif'],
+      },
     },
   },
   plugins: [],
