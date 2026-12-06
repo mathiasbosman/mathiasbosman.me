@@ -11,7 +11,7 @@ export const HeroSection = (): ReactElement => {
         aria-hidden="true"
         className="pointer-events-none absolute -right-[24rem] -top-[26rem] h-[47rem] w-[47rem] rounded-full border border-electric/25 dark:border-pink/55 sm:-right-[20rem] sm:-top-[28rem] lg:-right-[16rem] lg:-top-[30rem] lg:h-[58rem] lg:w-[58rem]"
       />
-      <Container className="relative pb-8 pt-24 sm:pt-32 lg:pb-10 lg:pt-44">
+      <Container className="relative pb-8 pt-16 sm:pt-20 lg:pb-10 lg:pt-24">
         <div className="grid items-center gap-20 lg:grid-cols-12 lg:gap-10">
           <div className="lg:col-span-7">
             <p className="flex items-center gap-2 text-[0.6875rem] font-bold uppercase tracking-[0.2em] text-ink/65 dark:text-warm/55">

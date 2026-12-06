@@ -28,10 +28,7 @@ export const SiteHeader = (): ReactElement => {
   };
 
   return (
-    <header
-      className="sticky top-0 z-30 border-b border-ink/10 bg-paper/90 backdrop-blur-md dark:border-white/10 dark:bg-night/90"
-      id="top"
-    >
+    <header className="sticky top-0 z-30 border-b border-ink/10 bg-paper/90 backdrop-blur-md dark:border-white/10 dark:bg-night/90">
       <a
         className="absolute left-4 top-2 z-50 -translate-y-20 bg-ink px-4 py-2 text-xs font-semibold text-white transition-transform focus:translate-y-0 dark:bg-pink dark:text-night"
         href="#main-content"
