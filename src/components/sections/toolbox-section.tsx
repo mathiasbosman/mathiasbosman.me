@@ -1,6 +1,7 @@
 import type { ReactElement } from 'react';
 import Container from '@components/layout/container.tsx';
 import SectionLabel from '@components/ui/section-label.tsx';
+import SerifAccent from '@components/ui/serif-accent.tsx';
 import { portfolioConfig } from '@models/config/portfolio.config.ts';
 
 export const ToolboxSection = (): ReactElement => {
@@ -9,25 +10,24 @@ export const ToolboxSection = (): ReactElement => {
       <Container className="py-24 sm:py-28 lg:py-36">
         <div className="grid gap-8 lg:grid-cols-12">
           <SectionLabel className="text-ink/65 dark:text-warm/50 lg:col-span-3" label="Toolbox" />
-          <h2 className="max-w-[52rem] text-[clamp(2.75rem,5vw,4.5rem)] font-normal leading-[0.96] tracking-[-0.06em] lg:col-span-8 lg:col-start-4">
-            Deep backend roots. Broad product context.
+          <h2 className="reveal max-w-[52rem] text-[clamp(2.5rem,4.2vw,3.75rem)] font-normal leading-[0.96] tracking-[-0.06em] lg:col-span-8 lg:col-start-4">
+            Deep backend roots. Broad <SerifAccent className="text-electric dark:text-pink">product</SerifAccent>{' '}
+            context.
           </h2>
         </div>
 
         <div className="mt-16 grid border-l border-t border-ink/15 dark:border-white/15 sm:grid-cols-2 lg:mt-20 lg:grid-cols-4">
           {portfolioConfig.toolbox.map((group) => (
-            <section className="border-b border-r border-ink/15 p-5 dark:border-white/15 sm:p-6" key={group.label}>
-              <h3 className="text-[0.625rem] font-bold uppercase tracking-[0.18em] text-electric dark:text-pink">
+            <section
+              className="reveal border-b border-r border-ink/15 p-5 dark:border-white/15 sm:p-6"
+              key={group.label}
+            >
+              <h3 className="text-[0.6875rem] font-bold uppercase tracking-[0.18em] text-electric dark:text-pink">
                 {group.label}
               </h3>
-              <ul className="mt-5">
+              <ul className="mt-4 space-y-1 text-sm leading-6 text-ink/75 dark:text-warm/70">
                 {group.skills.map((skill) => (
-                  <li
-                    className="border-t border-ink/10 py-2.5 text-xs text-ink/75 first:border-t-0 dark:border-white/10 dark:text-warm/65"
-                    key={skill}
-                  >
-                    {skill}
-                  </li>
+                  <li key={skill}>{skill}</li>
                 ))}
               </ul>
             </section>

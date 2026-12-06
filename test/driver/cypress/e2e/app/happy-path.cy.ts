@@ -50,8 +50,8 @@ describe('One-page portfolio happy path', () => {
   });
 
   context('Mobile navigation', { viewportWidth: 375, viewportHeight: 812 }, () => {
-    it('keeps the main call to action available without a menu drawer', () => {
-      cy.get('nav[aria-label="Primary navigation"]').should('not.be.visible');
+    it('shows the primary navigation and keeps the main call to action available', () => {
+      cy.get('nav[aria-label="Primary navigation"]').should('be.visible');
       cy.get('a[href="#work"]').contains('Explore my work').click();
 
       cy.location('hash').should('eq', '#work');

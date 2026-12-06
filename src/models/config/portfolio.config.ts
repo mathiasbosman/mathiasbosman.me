@@ -33,12 +33,16 @@ export interface ToolboxGroup {
 }
 
 const CAREER_START_YEAR = 2012;
+const PUBLIC_SECTOR_START_YEAR = 2013;
+const PUBLIC_SECTOR_END_YEAR = 2024;
 const yearsInSoftware = new Date().getFullYear() - CAREER_START_YEAR;
+const yearsInPublicSector = PUBLIC_SECTOR_END_YEAR - PUBLIC_SECTOR_START_YEAR;
 
 export const portfolioConfig = {
   navigation: [
-    { href: '#work', label: 'Work' },
+    { href: '#work', label: 'Focus' },
     { href: '#experience', label: 'Experience' },
+    { href: '#projects', label: 'Projects' },
     { href: '#contact', label: 'Contact' },
   ] satisfies NavigationItem[],
   social: {
@@ -50,6 +54,10 @@ export const portfolioConfig = {
       href: 'https://linkedin.com/in/mathiasbosman',
       label: 'LinkedIn',
     },
+    source: {
+      href: 'https://github.com/mathiasbosman/mathiasbosman.me',
+      label: 'Source on GitHub',
+    },
   } satisfies Record<string, ExternalLinkConfig>,
   hero: {
     eyebrow: 'Java software developer · Belgium',
@@ -57,8 +65,8 @@ export const portfolioConfig = {
       'I’m Mathias, a backend engineer who turns complex operational rules into maintainable Java and Spring Boot products.',
     stats: [
       { value: `${yearsInSoftware}+`, label: 'Years in software' },
-      { value: 'Java', label: 'Backend focused' },
-      { value: '01', label: 'Product mindset' },
+      { value: `${yearsInPublicSector}`, label: 'Years in public-sector IT' },
+      { value: '5', label: 'Roles, from developer to team lead' },
     ] satisfies StatConfig[],
   },
   focus: {
@@ -140,6 +148,9 @@ export const portfolioConfig = {
       skills: ['Maven', 'GitLab CI', 'Docker', 'Tomcat', 'Linux', 'Azure'],
     },
   ] satisfies ToolboxGroup[],
+  contact: {
+    callToAction: 'Start a conversation on LinkedIn',
+  },
   about: {
     paragraphs: [
       'I started building things with Game Maker in the late nineties, moved through Pascal and PHP, and found my professional home in Java. A bachelor’s degree in Programming & Multimedia turned that curiosity into a career.',

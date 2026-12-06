@@ -1,0 +1,150 @@
+<!doctype html>
+<!--
+  Source for public/og-image.jpg (1200×630). Render it with scripts/og-image/render.sh.
+  Mirrors the hero section: keep copy and colours in sync with portfolio.config.ts and tailwind.config.js.
+-->
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Open Graph image</title>
+    <style>
+      @font-face {
+        font-family: 'Geist';
+        font-weight: 500;
+        src: url('../../node_modules/@fontsource/geist/files/geist-latin-500-normal.woff2');
+      }
+
+      @font-face {
+        font-family: 'Geist';
+        font-weight: 600;
+        src: url('../../node_modules/@fontsource/geist/files/geist-latin-600-normal.woff2');
+      }
+
+      @font-face {
+        font-family: 'Instrument Serif';
+        font-style: italic;
+        src: url('../../node_modules/@fontsource/instrument-serif/files/instrument-serif-latin-400-italic.woff2');
+      }
+
+      * {
+        box-sizing: border-box;
+        margin: 0;
+      }
+
+      body {
+        background: #f3f0e8;
+        color: #111820;
+        font-family: 'Geist', sans-serif;
+        height: 630px;
+        overflow: hidden;
+        position: relative;
+        width: 1200px;
+      }
+
+      .ring {
+        border: 1.5px solid rgb(23 86 255 / 25%);
+        border-radius: 50%;
+        height: 820px;
+        position: absolute;
+        right: -300px;
+        top: -380px;
+        width: 820px;
+      }
+
+      .copy {
+        left: 80px;
+        position: absolute;
+        top: 78px;
+        width: 640px;
+      }
+
+      .eyebrow {
+        align-items: center;
+        color: rgb(17 24 32 / 65%);
+        display: flex;
+        font-size: 17px;
+        font-weight: 600;
+        gap: 12px;
+        letter-spacing: 0.2em;
+        text-transform: uppercase;
+      }
+
+      .eyebrow::before {
+        background: #1756ff;
+        border-radius: 50%;
+        content: '';
+        height: 9px;
+        width: 9px;
+      }
+
+      h1 {
+        font-size: 104px;
+        font-weight: 600;
+        letter-spacing: -0.07em;
+        line-height: 0.9;
+        margin-top: 44px;
+      }
+
+      h1 em {
+        color: #1756ff;
+        font-family: 'Instrument Serif', serif;
+        font-weight: 400;
+        letter-spacing: -0.02em;
+      }
+
+      .domain {
+        font-size: 22px;
+        font-weight: 500;
+        left: 80px;
+        letter-spacing: -0.02em;
+        position: absolute;
+        top: 520px;
+      }
+
+      .domain span {
+        color: #1756ff;
+      }
+
+      .portrait {
+        position: absolute;
+        right: 96px;
+        top: 96px;
+        width: 330px;
+      }
+
+      .portrait::before {
+        background: #dfff00;
+        content: '';
+        inset: 0;
+        position: absolute;
+        transform: translate(16px, 20px);
+      }
+
+      figure {
+        background: #111820;
+        border: 7px solid #111820;
+        position: relative;
+        transform: rotate(1.5deg);
+      }
+
+      img {
+        aspect-ratio: 4 / 5;
+        display: block;
+        filter: grayscale(1) contrast(1.05);
+        object-fit: cover;
+        width: 100%;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="ring"></div>
+    <div class="copy">
+      <p class="eyebrow">Mathias Bosman · Java developer</p>
+      <h1>Software for<br /><em>systems</em> people<br />rely on.</h1>
+    </div>
+    <p class="domain">mathiasbosman<span>.</span>me</p>
+    <div class="portrait">
+      <figure><img alt="" src="../../src/assets/images/mathias_corp.webp" /></figure>
+    </div>
+  </body>
+</html>

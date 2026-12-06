@@ -29,6 +29,8 @@ index.html ── inline script: reads localStorage 'theme' / prefers-color-sche
 3. `postbuild` (`scripts/postBuild.cjs`) stamps `<lastmod>` in `dist/sitemap.xml` and copies `index.html` to `404.html`.
 4. Vercel builds and deploys: `main` goes to production, each PR gets a preview.
 
+The social preview `public/og-image.jpg` (1200×630) is not part of the build. Its source is `scripts/og-image/template.html`, which mirrors the hero; after changing the hero copy or colours, regenerate it locally with `scripts/og-image/render.sh` (needs Chrome or Chromium and Python 3 with Pillow) and commit the result.
+
 ## Testing layers
 
 | Layer      | Location                                                          | Runs in CI        |

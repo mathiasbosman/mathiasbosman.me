@@ -14,7 +14,7 @@ export const HeroSection = (): ReactElement => {
       <Container className="relative pb-8 pt-24 sm:pt-32 lg:pb-10 lg:pt-44">
         <div className="grid items-center gap-20 lg:grid-cols-12 lg:gap-10">
           <div className="lg:col-span-7">
-            <p className="flex items-center gap-2 text-[0.625rem] font-bold uppercase tracking-[0.2em] text-ink/65 dark:text-warm/55">
+            <p className="flex items-center gap-2 text-[0.6875rem] font-bold uppercase tracking-[0.2em] text-ink/65 dark:text-warm/55">
               <span aria-hidden="true" className="h-1.5 w-1.5 rounded-full bg-electric dark:bg-pink" />
               {portfolioConfig.hero.eyebrow}
             </p>
@@ -56,23 +56,23 @@ export const HeroSection = (): ReactElement => {
                 aria-hidden="true"
                 className="absolute inset-0 translate-x-3 translate-y-4 bg-acid dark:bg-pink sm:translate-x-4 sm:translate-y-5"
               />
-              <figure className="relative rotate-[1.5deg] border-[0.375rem] border-ink bg-ink dark:border-warm/90 dark:bg-night">
+              <figure className="group relative rotate-[1.5deg] border-[0.375rem] border-ink bg-ink hover:rotate-0 motion-safe:transition-transform motion-safe:duration-300 dark:border-warm/90 dark:bg-night">
                 <img
                   alt="Portrait of Mathias Bosman"
-                  className="aspect-[4/5] w-full bg-mist object-cover contrast-[1.05] grayscale transition duration-300 hover:rotate-0 hover:grayscale-0"
+                  className="aspect-[4/5] w-full bg-mist object-cover contrast-[1.05] grayscale transition duration-300 group-hover:grayscale-0"
                   decoding="async"
                   height="1000"
                   src={profilePicture}
                   width="800"
                 />
-                <figcaption className="flex items-center justify-between gap-4 px-3 py-2 text-[0.45rem] font-semibold uppercase tracking-[0.12em] text-white/80">
-                  <span>Based near Dendermonde</span>
-                  <span>BE · 50.98° N</span>
+                <figcaption className="flex flex-wrap items-center justify-between gap-x-3 gap-y-1 px-3 py-2 text-[0.6875rem] font-semibold uppercase tracking-[0.08em] text-white/80 sm:tracking-[0.12em]">
+                  <span className="whitespace-nowrap">Based near Dendermonde</span>
+                  <span className="whitespace-nowrap">BE · 50.98° N</span>
                 </figcaption>
               </figure>
               <p
                 aria-hidden="true"
-                className="absolute -right-8 top-1/2 hidden -translate-y-1/2 text-[0.45rem] font-bold uppercase tracking-[0.2em] text-ink/55 [writing-mode:vertical-rl] dark:text-warm/45 xl:block"
+                className="absolute -right-8 top-1/2 hidden -translate-y-1/2 text-[0.6875rem] font-bold uppercase tracking-[0.2em] text-ink/55 [writing-mode:vertical-rl] dark:text-warm/45 xl:block"
               >
                 Backend · product · systems
               </p>
@@ -80,16 +80,18 @@ export const HeroSection = (): ReactElement => {
           </div>
         </div>
 
-        <dl className="mt-24 grid border-t border-ink/15 dark:border-white/15 sm:grid-cols-3 lg:mt-40">
+        <dl className="mt-16 grid border-t border-ink/15 dark:border-white/15 sm:grid-cols-3 lg:mt-24">
           {portfolioConfig.hero.stats.map((stat) => (
             <div
-              className="flex items-baseline gap-2 border-b border-ink/15 py-5 dark:border-white/15 sm:border-b-0 sm:pr-6"
+              className="flex flex-col gap-1 border-b border-ink/15 py-6 dark:border-white/15 sm:border-b-0 sm:pr-6"
               key={stat.label}
             >
-              <dt className="order-2 text-[0.5625rem] font-semibold uppercase tracking-[0.16em] text-ink/65 dark:text-warm/60">
+              <dt className="order-2 text-[0.6875rem] font-semibold uppercase tracking-[0.16em] text-ink/65 dark:text-warm/60">
                 {stat.label}
               </dt>
-              <dd className="order-1 text-base font-semibold tracking-[-0.04em] dark:text-pink">{stat.value}</dd>
+              <dd className="order-1 text-4xl font-semibold tracking-[-0.06em] text-electric dark:text-pink sm:text-5xl">
+                {stat.value}
+              </dd>
             </div>
           ))}
         </dl>

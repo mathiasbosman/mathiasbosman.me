@@ -28,7 +28,10 @@ export const SiteHeader = (): ReactElement => {
   };
 
   return (
-    <header className="relative z-20 border-b border-ink/10 bg-paper dark:border-white/10 dark:bg-night" id="top">
+    <header
+      className="sticky top-0 z-30 border-b border-ink/10 bg-paper/90 backdrop-blur-md dark:border-white/10 dark:bg-night/90"
+      id="top"
+    >
       <a
         className="absolute left-4 top-2 z-50 -translate-y-20 bg-ink px-4 py-2 text-xs font-semibold text-white transition-transform focus:translate-y-0 dark:bg-pink dark:text-night"
         href="#main-content"
@@ -46,7 +49,7 @@ export const SiteHeader = (): ReactElement => {
 
         <nav
           aria-label="Primary navigation"
-          className="absolute left-1/2 hidden -translate-x-1/2 items-center gap-8 text-[0.6875rem] font-semibold text-ink dark:text-warm sm:flex lg:gap-12"
+          className="flex items-center gap-3 text-[0.6875rem] font-semibold text-ink dark:text-warm sm:absolute sm:left-1/2 sm:-translate-x-1/2 sm:gap-8 lg:gap-12"
         >
           {portfolioConfig.navigation.map((item) => (
             <a
@@ -61,7 +64,7 @@ export const SiteHeader = (): ReactElement => {
 
         <div className="flex items-center gap-5">
           <ExternalLink
-            className="group hidden text-[0.6875rem] font-semibold underline decoration-ink/40 underline-offset-4 transition-colors hover:text-electric focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-electric dark:text-warm dark:decoration-white/25 dark:hover:text-pink dark:focus-visible:outline-pink lg:inline"
+            className="group hidden text-[0.6875rem] font-semibold underline decoration-ink/40 underline-offset-4 transition-colors hover:text-electric focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-electric dark:text-warm dark:decoration-white/25 dark:hover:text-pink dark:focus-visible:outline-pink sm:inline"
             href={portfolioConfig.social.linkedIn.href}
           >
             {portfolioConfig.social.linkedIn.label}
@@ -69,7 +72,7 @@ export const SiteHeader = (): ReactElement => {
           <button
             aria-label={`Switch to ${isDark ? 'light' : 'dark'} mode`}
             aria-pressed={isDark}
-            className="bordertext-ink/70 inline-flex h-8 w-8 items-center justify-center rounded-full transition-colors hover:border-electric hover:bg-electric hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-electric dark:border-white/20 dark:text-pink dark:hover:border-pink dark:hover:bg-pink dark:hover:text-night dark:focus-visible:outline-pink"
+            className="inline-flex h-8 w-8 items-center justify-center rounded-full border border-ink/20 text-ink/70 transition-colors hover:border-electric hover:bg-electric hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-electric dark:border-white/20 dark:text-pink dark:hover:border-pink dark:hover:bg-pink dark:hover:text-night dark:focus-visible:outline-pink"
             onClick={toggleTheme}
             title={`Switch to ${isDark ? 'light' : 'dark'} mode`}
             type="button"
