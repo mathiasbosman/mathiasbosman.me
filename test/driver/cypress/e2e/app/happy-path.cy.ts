@@ -29,7 +29,8 @@ describe('One-page portfolio happy path', () => {
       cy.get('footer a[href="#top"]').contains('Back to top').click();
 
       cy.location('hash').should('eq', '#top');
-      cy.get('#top').should('be.visible');
+      // The header is sticky, so it is always visible: assert the page actually scrolled back up.
+      cy.window().its('scrollY').should('eq', 0);
     });
 
     it('switches themes and remembers the choice', () => {
