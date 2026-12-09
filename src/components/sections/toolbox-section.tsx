@@ -11,8 +11,7 @@ export const ToolboxSection = (): ReactElement => {
         <div className="grid gap-8 lg:grid-cols-12">
           <SectionLabel className="text-ink/65 dark:text-warm/50 lg:col-span-3" label="Toolbox" />
           <h2 className="reveal max-w-[52rem] text-[clamp(2.5rem,4.2vw,3.75rem)] font-normal leading-[0.96] tracking-[-0.06em] lg:col-span-8 lg:col-start-4">
-            Deep backend roots. Broad <SerifAccent className="text-electric dark:text-pink">product</SerifAccent>{' '}
-            context.
+            The <SerifAccent className="text-electric dark:text-pink">tools</SerifAccent> I reach for.
           </h2>
         </div>
 

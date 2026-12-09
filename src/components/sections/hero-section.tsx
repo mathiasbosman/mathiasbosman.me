@@ -16,20 +16,20 @@ export const HeroSection = (): ReactElement => {
           <div className="lg:col-span-7">
             <p className="flex items-center gap-2 text-[0.6875rem] font-bold uppercase tracking-[0.2em] text-ink/65 dark:text-warm/55">
               <span aria-hidden="true" className="h-1.5 w-1.5 rounded-full bg-electric dark:bg-pink" />
-              {portfolioConfig.hero.eyebrow}
+              Java software developer · Belgium
             </p>
             <h1 className="mt-8 max-w-[48rem] text-[clamp(3.65rem,7.3vw,6.75rem)] font-semibold leading-[0.88] tracking-[-0.075em] sm:mt-10">
-              <span className="block">Software for</span>
+              <span className="block">Making</span>
               <span className="block">
                 <span className="font-serif font-normal italic tracking-[-0.045em] text-electric dark:text-pink">
-                  systems
+                  complex systems
                 </span>{' '}
-                people
+                work.
               </span>
-              <span className="block">rely on.</span>
             </h1>
             <p className="mt-10 max-w-[34rem] text-base leading-7 text-ink/70 dark:text-warm/65 sm:text-lg sm:leading-8">
-              {portfolioConfig.hero.introduction}
+              Hey, I’m Mathias, a Java developer from Belgium with a soft spot for backend architecture, complex
+              business logic and figuring out how things work.
             </p>
             <div className="mt-10 flex flex-wrap items-center gap-8">
               <a

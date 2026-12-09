@@ -14,9 +14,15 @@ export const FocusSection = (): ReactElement => {
             <span className="font-serif italic tracking-[-0.035em] dark:text-pink">complexity</span> of real work.
           </h2>
           <div className="space-y-6 text-sm leading-7 text-white/65 dark:text-warm/60 sm:text-base lg:col-span-4 lg:col-start-9 lg:pt-2">
-            {portfolioConfig.focus.description.map((paragraph) => (
-              <p key={paragraph}>{paragraph}</p>
-            ))}
+            <p>
+              I currently work at Déhora Belgium, developing Planpoint, a workforce management platform for planning and
+              time registration.
+            </p>
+            <p>
+              My day-to-day work involves Java, Spring Boot, integrations, database performance and occasionally
+              venturing into the frontend. I particularly enjoy untangling complex business rules and making them easier
+              to understand, implement and maintain.
+            </p>
           </div>
         </div>
         <ul className="mt-14 flex flex-wrap gap-2.5 lg:mt-16">

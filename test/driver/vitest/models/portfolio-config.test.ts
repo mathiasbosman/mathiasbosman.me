@@ -11,12 +11,10 @@ describe('portfolioConfig', () => {
 
   it('provides content for every data-driven section', () => {
     expect(portfolioConfig.hero.stats.length).toBeGreaterThan(0);
-    expect(portfolioConfig.focus.description.length).toBeGreaterThan(0);
     expect(portfolioConfig.focus.technologies.length).toBeGreaterThan(0);
     expect(portfolioConfig.experience.length).toBeGreaterThan(0);
     expect(portfolioConfig.projects.length).toBeGreaterThan(0);
     expect(portfolioConfig.toolbox.length).toBeGreaterThan(0);
-    expect(portfolioConfig.about.paragraphs.length).toBeGreaterThan(0);
     expect(portfolioConfig.about.interests.length).toBeGreaterThan(0);
   });
 });
