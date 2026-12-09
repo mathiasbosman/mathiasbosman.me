@@ -60,9 +60,6 @@ export const portfolioConfig = {
     },
   } satisfies Record<string, ExternalLinkConfig>,
   hero: {
-    eyebrow: 'Java software developer · Belgium',
-    introduction:
-      'I’m Mathias, a backend engineer who turns complex operational rules into maintainable Java and Spring Boot products.',
     stats: [
       { value: `${yearsInSoftware}+`, label: 'Years in software' },
       { value: `${yearsInPublicSector}`, label: 'Years in public-sector IT' },
@@ -70,10 +67,6 @@ export const portfolioConfig = {
     ] satisfies StatConfig[],
   },
   focus: {
-    description: [
-      'At Déhora Belgium, I work on Planpoint software for workforce management, planning and time registration.',
-      'My work spans backend architecture, integrations, security and performance; always with an eye on the people using the product every day.',
-    ],
     technologies: ['Java 21', 'Spring Boot', 'REST APIs', 'SQL Server', 'React', 'Azure'],
   },
   experience: [
@@ -148,14 +141,7 @@ export const portfolioConfig = {
       skills: ['Maven', 'GitLab CI', 'Docker', 'Tomcat', 'Linux', 'Azure'],
     },
   ] satisfies ToolboxGroup[],
-  contact: {
-    callToAction: 'Start a conversation on LinkedIn',
-  },
   about: {
-    paragraphs: [
-      'I started building things with Game Maker in the late nineties, moved through Pascal and PHP, and found my professional home in Java. A bachelor’s degree in Programming & Multimedia turned that curiosity into a career.',
-      'I also trained as a stage-lighting technician; a second passion that still shapes how I think about timing, detail and audience experience. At home, my Home Assistant obsession means there’s always one more thing to automate. Away from a screen, you’ll usually find me swimming, cycling, at the theatre or out on my motorbike.',
-    ],
     interests: ['Swimming', 'Cycling', 'Stage lighting', 'Home Assistant', 'Motorcycles', 'Theme parks', 'Networks'],
   },
 } as const;

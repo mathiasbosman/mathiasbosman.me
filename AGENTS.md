@@ -10,7 +10,7 @@ Personal portfolio site: a static single-page app (React 18, TypeScript strict, 
 
 | Path                                           | Purpose                                                                      |
 | ---------------------------------------------- | ---------------------------------------------------------------------------- |
-| `src/models/config/portfolio.config.ts`        | All site content and its types. Most content changes start here              |
+| `src/models/config/portfolio.config.ts`        | Structured content (lists, links, stats) and its types                       |
 | `src/components/sections/`                     | One component per page section, rendered in order by `app.tsx`               |
 | `src/components/layout/`, `src/components/ui/` | Header/footer/container and small shared UI                                  |
 | `index.html`                                   | Shell, meta tags, inline theme bootstrap (dark mode)                         |
@@ -35,7 +35,7 @@ Architecture details: `docs/architecture.md`.
 
 - Use the path aliases `@/`, `@assets/`, `@components/`, `@models/`; imports include the `.tsx`/`.ts` extension.
 - Type-only imports use `import type` (enforced). No `console` (enforced).
-- Content belongs in `portfolio.config.ts`, not hard-coded in components.
+- Structured or repeated content (lists, links, stats) belongs in `portfolio.config.ts`; one-off prose (headings, paragraphs) lives inline in its section component.
 - Styling is Tailwind utility classes; dark mode is class-based (`dark:` variants).
 - Follow existing patterns; prefer the smallest complete change. No unrelated refactors, speculative abstractions or new dependencies without a clear need.
 - `tsconfig.json` includes `test/**`, so tests are type-checked by `npm run build`.

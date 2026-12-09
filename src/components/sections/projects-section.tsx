@@ -11,11 +11,13 @@ export const ProjectsSection = (): ReactElement => {
         <div className="lg:col-span-4">
           <SectionLabel className="text-ink/65 dark:text-warm/50" label="Selected projects" />
           <h2 className="reveal mt-10 max-w-[24rem] text-[clamp(2.5rem,4.2vw,3.75rem)] font-normal leading-[0.95] tracking-[-0.06em]">
-            Useful experiments, built in the <SerifAccent className="text-electric dark:text-pink">open</SerifAccent>.
+            Things I build because I&#39;m <SerifAccent className="text-electric dark:text-pink">curious</SerifAccent>.
           </h2>
           <p className="mt-8 max-w-[22rem] text-sm leading-6 text-ink/65 dark:text-warm/55">
-            Side projects are where I test an idea, learn a technology and keep the curious part of software development
-            alive.
+            Not every project needs a business case. Sometimes I just want to explore a technology, solve an annoying
+            problem or find out whether an idea actually works.
+            <br />
+            Here are a few of those experiments.
           </p>
         </div>
 

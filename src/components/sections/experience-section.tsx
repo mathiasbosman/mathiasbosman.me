@@ -11,10 +11,14 @@ export const ExperienceSection = (): ReactElement => {
         <div className="grid gap-8 lg:grid-cols-12">
           <SectionLabel className="text-ink/65 dark:text-warm/50 lg:col-span-3" label="Experience" />
           <h2 className="reveal max-w-[50rem] text-[clamp(2.5rem,4.2vw,3.75rem)] font-normal leading-[0.96] tracking-[-0.06em] lg:col-span-8 lg:col-start-4">
-            A career built across code, delivery and{' '}
-            <SerifAccent className="text-electric dark:text-pink">leadership</SerifAccent>.
+            From <SerifAccent className="text-electric dark:text-pink">writing code</SerifAccent> to leading teams. And
+            back.
           </h2>
         </div>
+        <p className="mt-2 text-ink/65 dark:text-warm/55 lg:mt-10">
+          I&#39;ve spent over a decade working in software, taking on roles in development, application management and
+          project leadership. Along the way, I discovered that solving technical problems is where I feel most at home.
+        </p>
 
         <div className="mt-16 border-t border-ink/15 dark:border-white/15 lg:mt-20">
           {portfolioConfig.experience.map((entry) => (
