@@ -31,7 +31,7 @@
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
     "@typescript-eslint/eslint-plugin": "^8.45.0",
-    "@typescript-eslint/parser": "^8.31.1",
+    "@typescript-eslint/parser": "^8.79.0",
     "@vitejs/plugin-react": "^4.3.4",
     "autoprefixer": "^10.4.14",
     "axe-core": "^4.10.3",
